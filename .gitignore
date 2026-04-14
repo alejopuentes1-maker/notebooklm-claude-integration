@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# NotebookLM specific - SENSIBLE DATA
+skills/notebooklm/.venv/
+skills/notebooklm/data/
+skills/notebooklm-sync/.venv/
+memory-notebooklm/syntheses/
+memory-notebooklm/projects.json
+
+# Local configuration
+*.local.json
+.claude/settings.local.json
+
+# Cache and temp
+.cache/
+*.tmp
+.pytest_cache/
+
+# Node (if used)
+node_modules/
+npm-debug.log
